@@ -1,0 +1,30 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* 大衍品牌色：科技深青/靛蓝 */
+:root {
+  --ifm-color-primary: #1f6feb;
+  --ifm-color-primary-dark: #1c64d4;
+  --ifm-color-primary-darker: #1a5cc6;
+  --ifm-color-primary-darkest: #164ca2;
+  --ifm-color-primary-light: #3a7fee;
+  --ifm-color-primary-lighter: #4a8bee;
+  --ifm-color-primary-lightest: #6da4f1;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+/* For readability concerns, you should choose a lighter palette in dark mode. */
+[data-theme='dark'] {
+  --ifm-color-primary: #4c9eff;
+  --ifm-color-primary-dark: #388fee;
+  --ifm-color-primary-darker: #2f85e7;
+  --ifm-color-primary-darkest: #1f6fd1;
+  --ifm-color-primary-light: #6cb0ff;
+  --ifm-color-primary-lighter: #7fbbff;
+  --ifm-color-primary-lightest: #a5cdff;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}

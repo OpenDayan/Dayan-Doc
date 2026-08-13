@@ -1,0 +1,8 @@
+{
+  "label": "AI 核",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "description": "标量核（WiredRV）与张量核（MAT / VPU / DMA / URAM）的设计。"
+  }
+}

@@ -2,9 +2,9 @@
 sidebar_position: 3
 ---
 
-# npu-kernels
+# Dayan-ops
 
-`npu-kernels` 是 Dayan 软件栈中的张量测试程序仓库，主要用于生成裸机测试 ELF、组织 kernel 示例，以及验证 RVT 指令和基础算子是否工作正常。
+`Dayan-ops` 是 Dayan 软件栈中的算子测试程序仓库，主要用于生成裸机测试 ELF、组织 kernel 示例，以及验证 RVT 指令和基础算子是否工作正常。
 
 ## 主要作用
 
@@ -16,11 +16,11 @@ sidebar_position: 3
 | kernel 示例 | 提供常见张量算子的实现 |
 | 调试入口 | 为仿真器和 GDB 提供可执行测试程序 |
 
-顶层脚本 `2.compile_kernels.sh` 会进入这个目录执行 `make clean` 和 `make`，再把产物拷贝到 `npu-setup/bin/`。
+顶层脚本 `2.compile_kernels.sh` 会进入这个目录执行 `make clean` 和 `make`，再把产物拷贝到 `Dayan-setup/bin/`。
 
 ## 目录说明
 
-`npu-kernels` 顶层常见目录如下：
+`Dayan-ops` 顶层常见目录如下：
 
 | 路径 | 说明 |
 | --- | --- |
@@ -42,18 +42,18 @@ sidebar_position: 3
 | RISC-V 目标构建 | `make clean && make` | 生成面向目标环境的测试程序 |
 | 本地 x64 构建 | `make clean && EMU=1 make` | 在本地 Linux 环境中快速调试 |
 
-在 `npu-setup` 中，通常不直接手工进入该目录构建，而是通过顶层脚本统一触发，详见[环境构建](./environment)。
+在 `Dayan-setup` 中，通常不直接手工进入该目录构建，而是通过顶层脚本统一触发，详见[环境构建](./environment)。
 
 ## 产物
 
-顶层脚本执行后，拷贝到 `npu-setup/bin/` 的输出为：
+顶层脚本执行后，拷贝到 `Dayan-setup/bin/` 的输出为：
 
 | 产物 | 说明 |
 | --- | --- |
 | `bin/kernels_pack.elf` | 打包后的裸机测试程序 |
 | `bin/kernels_pack.elf.objdump` | 反汇编结果，便于调试 |
 
-这些产物会被后续的仿真器启动脚本直接引用。此外，`npu-kernels` 自身构建目录还会生成 `workspace/npu-kernels/bin/kernels_pack.packed.c`，供 runtime 测试和 llama.cpp 集成构建时链接使用。
+这些产物会被后续的仿真器启动脚本直接引用。此外，`Dayan-ops` 自身构建目录还会生成 `workspace/Dayan-ops/bin/kernels_pack.packed.c`，供 runtime 测试和 llama.cpp 集成构建时链接使用。
 
 ## 测试内容
 

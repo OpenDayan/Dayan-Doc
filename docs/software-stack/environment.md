@@ -4,7 +4,7 @@ sidebar_position: 2
 
 # 环境构建
 
-本文档说明 `npu-setup` 顶层脚本的职责，以及推荐的构建、调试和运行顺序。
+本文档说明 `Dayan-setup` 顶层脚本的职责，以及推荐的构建、调试和运行顺序。
 
 ## 使用前提
 
@@ -16,18 +16,18 @@ sidebar_position: 2
 - 系统库和工具：`libglib2.0-dev`、`libfuse3-dev`、`fuse3`、`curl`、`xz-utils`
 - RISC-V 交叉编译工具链：`riscv64-unknown-elf-*`
 
-如果交叉工具链没有加入 `PATH`，`npu-kernels` 和 `npu-firmware` 无法正常编译。
+如果交叉工具链没有加入 `PATH`，`Dayan-ops` 和 `Dayan-Firmware` 无法正常编译。
 
 ## 顶层脚本
 
-`npu-setup` 根目录中的脚本按编号组织：
+`Dayan-setup` 根目录中的脚本按编号组织：
 
 | 脚本 | 作用 |
 | --- | --- |
 | `1.init_repo.sh` | 创建 `workspace/` 并执行 `git submodule update --init` 初始化子模块 |
-| `2.compile_kernels.sh` | 编译 `npu-kernels` 并导出测试 ELF |
-| `3.compile_emu.sh` | 编译 `rvtng-cmodel` |
-| `4.compile_qemu.sh` | 编译 `npu-qemu` |
+| `2.compile_kernels.sh` | 编译 `Dayan-ops` 并导出测试 ELF |
+| `3.compile_emu.sh` | 编译 `Dayan-EMU` |
+| `4.compile_qemu.sh` | 编译 `QEMU` |
 | `5.compile_firmware.sh` | 编译两套 bootrom 固件 |
 | `6.0.run_emu_noruntime.sh` | 启动无 runtime 的调试环境 |
 | `6.1.run_gdb_noruntime.sh` | 用 GDB 连接无 runtime 环境 |
@@ -114,10 +114,10 @@ sidebar_position: 2
 
 该脚本会：
 
-- 重新编译一次 `npu-kernels`
+- 重新编译一次 `Dayan-ops`
 - 在 `workspace/llama.cpp/build_emu` 下构建 `llama.cpp`
 - 打开 `GGML_RNPU`
-- 指定 `npu-runtime` 和 `npu-kernels` 路径
+- 指定 `Dayan-Runtime` 和 `Dayan-ops` 路径
 - 关闭 FPGA 相关选项
 
 编译完成后可执行：
@@ -137,4 +137,4 @@ sidebar_position: 2
 ./clean.sh
 ```
 
-该脚本会清理顶层 `bin/`，以及 `llama.cpp`、`npu-firmware`、`npu-kernels`、`npu-qemu`、`rvtng-cmodel` 的构建产物。
+该脚本会清理顶层 `bin/`，以及 `llama.cpp`、`Dayan-Firmware`、`Dayan-ops`、`QEMU`、`Dayan-EMU` 的构建产物。

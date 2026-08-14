@@ -23,8 +23,8 @@ sidebar_position: 6
 | 选项 | 作用 |
 | --- | --- |
 | `-DGGML_RNPU=ON` | 打开 Dayan NPU 后端 |
-| `-DRNPU_RT_PATH=...` | 指定 `npu-runtime` 路径 |
-| `-DRNPU_KERNEL_PATH=...` | 指定 `npu-kernels` 路径 |
+| `-DRNPU_RT_PATH=...` | 指定 `Dayan-Runtime` 路径 |
+| `-DRNPU_KERNEL_PATH=...` | 指定 `Dayan-ops` 路径 |
 | `-DUSE_FPGA=OFF` | 使用仿真环境而非 FPGA |
 | `-DGGML_OPENMP=OFF` | 关闭 OpenMP |
 | `-DGGML_NATIVE=OFF` | 关闭本机指令优化 |
@@ -41,7 +41,7 @@ sidebar_position: 6
 | `build_emu/` | 顶层脚本创建的仿真构建目录 |
 | `tools/`、`examples/` | llama.cpp 自带工具与示例 |
 
-如果只是按照 `npu-setup` 的既定流程运行，不需要直接进入这些目录做额外操作。
+如果只是按照 `Dayan-setup` 的既定流程运行，不需要直接进入这些目录做额外操作。
 
 ## 运行流程
 
@@ -75,8 +75,8 @@ sidebar_position: 6
 
 | 组件 | 作用 |
 | --- | --- |
-| `npu-runtime` | 提供运行时接口 |
-| `npu-kernels` | 提供 kernel 相关产物 |
-| `rvtng-cmodel` | 提供张量指令仿真 |
-| `npu-qemu` | 提供整机模拟环境 |
-| `npu-firmware` | 提供启动固件 |
+| `Dayan-Runtime` | 提供运行时接口 |
+| `Dayan-ops` | 提供 kernel 相关产物 |
+| `Dayan-EMU` | 提供张量指令仿真 |
+| `QEMU` | 提供整机模拟环境 |
+| `Dayan-Firmware` | 提供启动固件 |

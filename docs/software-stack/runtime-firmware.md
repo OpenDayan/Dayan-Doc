@@ -4,11 +4,11 @@ sidebar_position: 5
 
 # Runtime 与 Firmware
 
-`npu-runtime` 和 `npu-firmware` 分别对应运行时软件层和启动固件层。前者负责向上提供可调用接口，后者负责提供整机启动所需的 bootrom。
+`Dayan-Runtime` 和 `Dayan-Firmware` 分别对应运行时软件层和启动固件层。前者负责向上提供可调用接口，后者负责提供整机启动所需的 bootrom。
 
-## npu-runtime
+## Dayan-Runtime
 
-`npu-runtime` 主要由三部分组成：
+`Dayan-Runtime` 主要由三部分组成：
 
 | 部分 | 作用 |
 | --- | --- |
@@ -27,9 +27,9 @@ sidebar_position: 5
 
 这个子仓主要服务于上层软件集成，特别是 `llama.cpp` 的 NPU 后端接入；其 driver 层还提供 `npu_device_init/deinit`、`npu_mmio_read/write`、`npu_memcpy_to_dev`、`npu_memcpy_from_dev`、`npu_start`、`npu_check`、`npu_abort` 等同步接口。NPU-Linker 的用法是 `python NPULinker.py YOUR_ELF_FILE`，用于把设备端 ELF 转成 runtime 可加载的 kernel 描述和 C 数据文件。
 
-## npu-firmware
+## Dayan-Firmware
 
-`npu-firmware` 用于生成 NPU 启动固件。当前工作空间中有两套固件目录：
+`Dayan-firmware` 用于生成 NPU 启动固件。当前工作空间中有两套固件目录：
 
 | 目录 | 作用 |
 | --- | --- |
@@ -40,7 +40,7 @@ sidebar_position: 5
 
 ### 构建产物
 
-在 `npu-setup` 顶层，主要产物是以下两个文件：
+在 `Dayan-setup` 顶层，主要产物是以下两个文件：
 
 | 顶层产物 | 来源 | 用途 |
 | --- | --- | --- |

@@ -3,6 +3,6 @@
   "position": 4,
   "link": {
     "type": "generated-index",
-    "description": "张量指令集模拟器、系统软件与基于 Triton 的 AI 编译工具链。"
+    "description": "张量指令集模拟器、系统软件与基于 Triton 的 AI 编译工具链，以及 npu-setup 工作空间的构建与使用。"
   }
 }

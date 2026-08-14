@@ -68,3 +68,4 @@ RVT 采用不同的思路——**以张量为基本操作对象**：一条指令
 - [SoC 设计文档](./architecture/soc)
 - [标量核 WiredRV](./ai-core/scalar-core)
 - [张量核各单元](./ai-core/tensor-core/overview)
+- [AI 软件栈](./software-stack/intro)

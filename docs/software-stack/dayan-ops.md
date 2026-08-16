@@ -16,7 +16,7 @@ sidebar_position: 3
 | kernel 示例 | 提供常见张量算子的实现 |
 | 调试入口 | 为仿真器和 GDB 提供可执行测试程序 |
 
-顶层脚本 `2.compile_kernels.sh` 会进入这个目录执行 `make clean` 和 `make`，再把产物拷贝到 `Dayan-setup/bin/`。
+顶层脚本 `2.compile_kernels.sh` 会进入这个目录执行 `make clean` 和 `make`，再把产物拷贝到 `Dayan-Setup/bin/`。
 
 ## 目录说明
 
@@ -42,11 +42,11 @@ sidebar_position: 3
 | RISC-V 目标构建 | `make clean && make` | 生成面向目标环境的测试程序 |
 | 本地 x64 构建 | `make clean && EMU=1 make` | 在本地 Linux 环境中快速调试 |
 
-在 `Dayan-setup` 中，通常不直接手工进入该目录构建，而是通过顶层脚本统一触发，详见[环境构建](./environment)。
+在 `Dayan-Setup` 中，通常不直接手工进入该目录构建，而是通过顶层脚本统一触发，详见[环境构建](./environment)。
 
 ## 产物
 
-顶层脚本执行后，拷贝到 `Dayan-setup/bin/` 的输出为：
+顶层脚本执行后，拷贝到 `Dayan-Setup/bin/` 的输出为：
 
 | 产物 | 说明 |
 | --- | --- |

@@ -11,9 +11,9 @@ sidebar_position: 1
 - **编译工具链**：基于 **Triton** 的 AI 编译工具链，将主流神经网络模型编译为 RVT 指令。
 - **配套工具**（规划中）：调试、优化、开发等工具。
 
-## Dayan-setup 工作空间
+## Dayan-Setup 工作空间
 
-`Dayan-setup` 将大衍相关的软件组件组织在一个统一工作空间中。顶层脚本负责初始化子模块、编译各子仓，并将常用产物汇总到 `bin/` 目录。
+`Dayan-Setup` 将大衍相关的软件组件组织在一个统一工作空间中。顶层脚本负责初始化子模块、编译各子仓，并将常用产物汇总到 `bin/` 目录。
 
 软件栈中的核心组件如下：
 
@@ -39,7 +39,7 @@ sidebar_position: 1
 5. 启动仿真环境
 6. 通过 GDB 连接调试
 
-详见[环境构建](./environment)、[Dayan-ops](./npu-kernels)与[模拟器](./simulator)。
+详见[环境构建](./environment)、[Dayan-ops](./dayan-ops)与[模拟器](./simulator)。
 
 ### llama.cpp 集成链路
 
@@ -57,7 +57,7 @@ sidebar_position: 1
 | 页面 | 内容 |
 | --- | --- |
 | [环境构建](./environment) | 顶层脚本、构建顺序、调试流程和 llama.cpp 运行方法 |
-| [Dayan-ops](./npu-kernels) | `Dayan-ops` 的目录说明、构建产物和测试内容 |
+| [Dayan-ops](./dayan-ops) | `Dayan-ops` 的目录说明、构建产物和测试内容 |
 | [模拟器](./simulator) | `Dayan-EMU` 与 `QEMU` 的作用和使用场景 |
 | [Runtime 与 Firmware](./runtime-firmware) | `Dayan-Runtime` 与 `Dayan-Firmware` 的作用和使用场景 |
 | [llama.cpp](./llama-cpp) | `llama.cpp` 集成路径和推理示例入口 |

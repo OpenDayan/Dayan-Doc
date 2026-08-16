@@ -41,7 +41,7 @@ sidebar_position: 6
 | `build_emu/` | 顶层脚本创建的仿真构建目录 |
 | `tools/`、`examples/` | llama.cpp 自带工具与示例 |
 
-如果只是按照 `Dayan-setup` 的既定流程运行，不需要直接进入这些目录做额外操作。
+如果只是按照 `Dayan-Setup` 的既定流程运行，不需要直接进入这些目录做额外操作。
 
 ## 运行流程
 

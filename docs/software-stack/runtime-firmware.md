@@ -29,7 +29,7 @@ sidebar_position: 5
 
 ## Dayan-Firmware
 
-`Dayan-firmware` 用于生成 NPU 启动固件。当前工作空间中有两套固件目录：
+`Dayan-Firmware` 用于生成 NPU 启动固件。当前工作空间中有两套固件目录：
 
 | 目录 | 作用 |
 | --- | --- |
@@ -40,7 +40,7 @@ sidebar_position: 5
 
 ### 构建产物
 
-在 `Dayan-setup` 顶层，主要产物是以下两个文件：
+在 `Dayan-Setup` 顶层，主要产物是以下两个文件：
 
 | 顶层产物 | 来源 | 用途 |
 | --- | --- | --- |

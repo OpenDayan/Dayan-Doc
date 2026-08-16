@@ -4,7 +4,7 @@ sidebar_position: 4
 
 # 模拟器
 
-Dayan 软件栈中与执行环境相关的两个核心子仓是 `Dayan-EMU` 和 `QEMU`。前者负责张量指令仿真，后者负责标量核和整机模拟。两者组合后构成 `Dayan-setup` 的主要运行环境。
+Dayan 软件栈中与执行环境相关的两个核心子仓是 `Dayan-EMU` 和 `QEMU`。前者负责张量指令仿真，后者负责标量核和整机模拟。两者组合后构成 `Dayan-Setup` 的主要运行环境。
 
 ## 组件分工
 
@@ -52,4 +52,4 @@ Dayan 软件栈中与执行环境相关的两个核心子仓是 `Dayan-EMU` 和 
 | 固定前端模式 | 在 `Dayan-EMU` 子仓内直接启动 `./bin/rvt_emulator`，默认使用 QEMU 参数并等待调试器连接 |
 | 自定义前端模式 | 手工传入 QEMU 可执行文件和前端模拟器参数 |
 
-在 `Dayan-setup` 中，通常使用顶层脚本启动，而不是直接拼接完整参数，详见[环境构建](./environment)。
+在 `Dayan-Setup` 中，通常使用顶层脚本启动，而不是直接拼接完整参数，详见[环境构建](./environment)。

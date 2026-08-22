@@ -43,7 +43,7 @@ function HomepageHeader() {
 
 function StatsSection() {
   const stats = [
-    {value: '≥ 8 TFLOPS', label: '开源 AI 核算力'},
+    {value: 'TFLOPS 可定制', label: '开源 AI 核算力'},
     {value: 'FP8 / BF16', label: '主流混合精度'},
     {value: 'RISC-V', label: '张量扩展指令集'},
     {value: '全栈开源', label: '从 ISA 到软件栈'},

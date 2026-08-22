@@ -11,6 +11,7 @@
 ```
 docs/
 ├── intro.md                       # 大衍概览
+├── project-guide/                 # 项目指引：仓库职责与关系
 ├── architecture/                  # 架构设计
 │   ├── overview.md               # 微架构与编程模型
 │   └── soc.md                    # SoC 设计文档

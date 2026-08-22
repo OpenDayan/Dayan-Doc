@@ -106,6 +106,10 @@ const config: Config = {
               label: 'AI 软件栈',
               to: '/docs/software-stack/intro',
             },
+            {
+              label: '项目指引',
+              to: '/docs/project-guide/intro',
+            },
           ],
         },
         {

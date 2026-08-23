@@ -43,6 +43,36 @@ sidebar_position: 6
 
 如果只是按照 `Dayan-Setup` 的既定流程运行，不需要直接进入这些目录做额外操作。
 
+## 获取并转换示例模型
+
+当前示例使用 [DeepSeek-R1-Distill-Qwen-1.5B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B)。下载得到的是 Hugging Face 的 SafeTensors 权重；使用前需先转为 GGUF，再执行项目所用的量化步骤。
+
+假定 `llama.cpp` 与下载得到的 `DeepSeek-R1-Distill-Qwen-1.5B` 目录位于同一父目录：
+
+```text
+parent-directory/
+├── llama.cpp/
+└── DeepSeek-R1-Distill-Qwen-1.5B/
+```
+
+进入 `llama.cpp` 目录后，先安装转换依赖，并将 SafeTensors 模型转换为 F16 GGUF：
+
+```bash
+cd llama.cpp
+pip install -r requirements.txt
+
+python convert_hf_to_gguf.py ../DeepSeek-R1-Distill-Qwen-1.5B
+```
+
+该命令会在模型目录下生成 `DeepSeek-R1-Distill-Qwen-1.5B-F16.gguf`。随后仍在 `llama.cpp` 目录执行：
+
+```bash
+./build/bin/llama-quantize \
+  ../DeepSeek-R1-Distill-Qwen-1.5B/DeepSeek-R1-Distill-Qwen-1.5B-F16.gguf \
+  ../DeepSeek-R1-Distill-Qwen-1.5B/DeepSeek-R1-Distill-Qwen-1.5B-BF16.gguf \
+  BF16
+```
+
 ## 运行流程
 
 ```bash
@@ -57,7 +87,7 @@ sidebar_position: 6
 2. 启动仿真环境
 3. 调用 `llama-cli` 推理
 
-调用 `llama-cli` 推理前，需要先修改该脚本中的模型路径。
+调用 `llama-cli` 推理前，需要先完成上一节的模型下载、GGUF 转换与量化，并修改该脚本中的模型路径。
 
 ## 当前示例命令
 

@@ -322,6 +322,13 @@ BaseConfig    = MaxHartIdBits(2) ++ WithClockGateModel ++ XbarConfig ++ ControlB
 NpuCoreConfig = NpuCoreParamsKey := Some(NpuCoreParams())
 ```
 
+**算力指标**（`RvtsocConfig` 对应配置，时钟 1 GHz）：
+
+| 精度 | 峰值算力 |
+| --- | --- |
+| FP8 | 4 TFLOPS |
+| BF16 | 2 TFLOPS |
+
 | Config 片段 | 关键设置 |
 | --- | --- |
 | `XbarConfig` | `XbarParams()` 默认地址/位宽 |

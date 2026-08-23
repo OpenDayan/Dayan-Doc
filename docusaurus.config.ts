@@ -34,6 +34,20 @@ const config: Config = {
     locales: ['zh-Hans'],
   },
 
+  plugins: [
+    // 让 Markdown/MDX 中 require("*.cast") 返回资源 URL，用于 asciinema 播放器
+    () => ({
+      name: 'cast-asset',
+      configureWebpack() {
+        return {
+          module: {
+            rules: [{test: /\.cast$/, type: 'asset/resource'}],
+          },
+        };
+      },
+    }),
+  ],
+
   presets: [
     [
       'classic',

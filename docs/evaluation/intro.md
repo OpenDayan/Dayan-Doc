@@ -13,10 +13,3 @@ sidebar_position: 1
 ## 性能与演示
 
 在 FPGA 演示平台上基于 llama.cpp 完成 DeepSeek-R1-Distill-Qwen-1.5B 的端到端推理实测（DUT 主频 50 MHz），详见[实测演示](./demo)。
-
-:::note 待补充
-后续将补充：
-- 更高主频下的性能数据（吞吐 / 延迟 / 能效）
-- 推理效果演示视频
-- 与典型硬件的对比
-:::

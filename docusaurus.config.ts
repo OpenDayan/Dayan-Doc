@@ -149,7 +149,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} 大衍 Dayan 开源社区. Built with Docusaurus.`,
+      copyright: `Copyright © ${new Date().getFullYear()} The Dayan Team. Built with Docusaurus.`,
     },
     prism: {
       theme: prismThemes.github,

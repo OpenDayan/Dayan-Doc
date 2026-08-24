@@ -1,0 +1,54 @@
+{
+  "version.label": {
+    "message": "Next",
+    "description": "The label for version current"
+  },
+  "sidebar.docs.category.架构设计": {
+    "message": "Architecture",
+    "description": "The label for category '架构设计' in sidebar 'docs'"
+  },
+  "sidebar.docs.category.架构设计.link.generated-index.description": {
+    "message": "Dayan microarchitecture, SoC integration, and address map.",
+    "description": "The generated-index page description for category '架构设计' in sidebar 'docs'"
+  },
+  "sidebar.docs.category.AI 核": {
+    "message": "AI Core",
+    "description": "The label for category 'AI 核' in sidebar 'docs'"
+  },
+  "sidebar.docs.category.AI 核.link.generated-index.description": {
+    "message": "Design of the scalar core (WiredRV) and the tensor core (MAT / VPU / DMA / URAM).",
+    "description": "The generated-index page description for category 'AI 核' in sidebar 'docs'"
+  },
+  "sidebar.docs.category.张量核": {
+    "message": "Tensor Core",
+    "description": "The label for category '张量核' in sidebar 'docs'"
+  },
+  "sidebar.docs.category.张量核.link.generated-index.description": {
+    "message": "Tensor core top level and its functional units: MAT, VPU, DMA, and URAM.",
+    "description": "The generated-index page description for category '张量核' in sidebar 'docs'"
+  },
+  "sidebar.docs.category.软件栈": {
+    "message": "Software Stack",
+    "description": "The label for category '软件栈' in sidebar 'docs'"
+  },
+  "sidebar.docs.category.软件栈.link.generated-index.description": {
+    "message": "The tensor ISA simulator, system software, the Triton-based AI compiler toolchain, and building & using the Dayan-Setup workspace.",
+    "description": "The generated-index page description for category '软件栈' in sidebar 'docs'"
+  },
+  "sidebar.docs.category.评估与演示": {
+    "message": "Evaluation & Demos",
+    "description": "The label for category '评估与演示' in sidebar 'docs'"
+  },
+  "sidebar.docs.category.评估与演示.link.generated-index.description": {
+    "message": "Evaluate technical feasibility via the simulator, AI core RTL, and FPGA demo platforms.",
+    "description": "The generated-index page description for category '评估与演示' in sidebar 'docs'"
+  },
+  "sidebar.docs.category.社区": {
+    "message": "Community",
+    "description": "The label for category '社区' in sidebar 'docs'"
+  },
+  "sidebar.docs.category.社区.link.generated-index.description": {
+    "message": "Bringing contributors together to grow the AI software and hardware developer ecosystem.",
+    "description": "The generated-index page description for category '社区' in sidebar 'docs'"
+  }
+}

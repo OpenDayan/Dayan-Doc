@@ -1,0 +1,46 @@
+{
+  "link.title.文档": {
+    "message": "Docs",
+    "description": "The title of the footer links column with title=文档 in the footer"
+  },
+  "link.title.资源": {
+    "message": "Resources",
+    "description": "The title of the footer links column with title=资源 in the footer"
+  },
+  "link.title.社区": {
+    "message": "Community",
+    "description": "The title of the footer links column with title=社区 in the footer"
+  },
+  "link.item.label.大衍概览": {
+    "message": "Dayan Overview",
+    "description": "The label of footer link with label=大衍概览 linking to /docs/intro"
+  },
+  "link.item.label.AI 核": {
+    "message": "AI Core",
+    "description": "The label of footer link with label=AI 核 linking to /docs/ai-core/scalar-core"
+  },
+  "link.item.label.AI 软件栈": {
+    "message": "AI Software Stack",
+    "description": "The label of footer link with label=AI 软件栈 linking to /docs/software-stack/intro"
+  },
+  "link.item.label.项目指引": {
+    "message": "Project Guide",
+    "description": "The label of footer link with label=项目指引 linking to /docs/project-guide/intro"
+  },
+  "link.item.label.博客": {
+    "message": "Blog",
+    "description": "The label of footer link with label=博客 linking to /blog"
+  },
+  "link.item.label.GitHub": {
+    "message": "GitHub",
+    "description": "The label of footer link with label=GitHub linking to https://github.com/OpenDayan"
+  },
+  "link.item.label.GitHub Discussions": {
+    "message": "GitHub Discussions",
+    "description": "The label of footer link with label=GitHub Discussions linking to https://github.com/OpenDayan"
+  },
+  "copyright": {
+    "message": "Copyright © 2026 The Dayan Team. Built with Docusaurus.",
+    "description": "The footer copyright"
+  }
+}

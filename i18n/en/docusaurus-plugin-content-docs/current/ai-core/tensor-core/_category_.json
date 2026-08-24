@@ -1,0 +1,8 @@
+{
+  "label": "张量核",
+  "position": 1,
+  "link": {
+    "type": "generated-index",
+    "description": "张量核顶层及 MAT、VPU、DMA、URAM 等功能单元。"
+  }
+}

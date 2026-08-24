@@ -2,6 +2,7 @@ import type {ReactNode} from 'react';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
+import Translate, {translate} from '@docusaurus/Translate';
 import Layout from '@theme/Layout';
 import HomepageFeatures from '@site/src/components/HomepageFeatures';
 import Heading from '@theme/Heading';
@@ -13,22 +14,25 @@ function HomepageHeader() {
   return (
     <header className={clsx('hero hero--primary', styles.heroBanner)}>
       <div className="container">
-        <p className={styles.eyebrow}>启蒙 NPU</p>
+        <p className={styles.eyebrow}>
+          <Translate id="homepage.eyebrow">启蒙 NPU</Translate>
+        </p>
         <Heading as="h1" className="hero__title">
           {siteConfig.title}
         </Heading>
         <p className={clsx('hero__subtitle', styles.subtitle)}>
-          张量原生 RISC-V + AI 解决方案
+          <Translate id="homepage.subtitle">张量原生 RISC-V + AI 解决方案</Translate>
         </p>
         <p className={styles.lead}>
-          面向张量计算打造 RISC-V 扩展指令集、AI 核与 AI 软件栈一体化方案，
-          大衍助力高能效推理 AI 芯片快速落地。
+          <Translate id="homepage.lead">
+            面向张量计算打造 RISC-V 扩展指令集、AI 核与 AI 软件栈一体化方案，大衍助力高能效推理 AI 芯片快速落地。
+          </Translate>
         </p>
         <div className={styles.buttons}>
           <Link
             className="button button--secondary button--lg"
             to="/docs/intro">
-            开始了解大衍
+            <Translate id="homepage.cta">开始了解大衍</Translate>
           </Link>
           <Link
             className={clsx('button button--outline button--secondary button--lg', styles.githubButton)}
@@ -43,10 +47,10 @@ function HomepageHeader() {
 
 function StatsSection() {
   const stats = [
-    {value: 'TFLOPS 可定制', label: '开源 AI 核算力'},
-    {value: 'FP8 / BF16', label: '主流混合精度'},
-    {value: 'RISC-V', label: '张量扩展指令集'},
-    {value: '全栈开源', label: '从 ISA 到软件栈'},
+    {value: translate({id: 'homepage.stats.0.value', message: 'TFLOPS 可定制'}), label: translate({id: 'homepage.stats.0.label', message: '开源 AI 核算力'})},
+    {value: translate({id: 'homepage.stats.1.value', message: 'FP8 / BF16'}), label: translate({id: 'homepage.stats.1.label', message: '主流混合精度'})},
+    {value: translate({id: 'homepage.stats.2.value', message: 'RISC-V'}), label: translate({id: 'homepage.stats.2.label', message: '张量扩展指令集'})},
+    {value: translate({id: 'homepage.stats.3.value', message: '全栈开源'}), label: translate({id: 'homepage.stats.3.label', message: '从 ISA 到软件栈'})},
   ];
   return (
     <section className={styles.stats}>
@@ -65,11 +69,18 @@ function StatsSection() {
 }
 
 export default function Home(): ReactNode {
-  const {siteConfig} = useDocusaurusContext();
   return (
     <Layout
-      title={`${siteConfig.title} · 张量原生 RISC-V + AI 解决方案`}
-      description="大衍是基于 RISC-V 张量扩展指令集、由开源 AI 核与 AI 软件栈组成的全栈 AI 推理平台，专注于高能效 AI 推理场景。">
+      title={translate({
+        id: 'homepage.title',
+        message: '大衍 · Dayan · 张量原生 RISC-V + AI 解决方案',
+        description: 'The homepage title for SEO',
+      })}
+      description={translate({
+        id: 'homepage.description',
+        message: '大衍是基于 RISC-V 张量扩展指令集、由开源 AI 核与 AI 软件栈组成的全栈 AI 推理平台，专注于高能效 AI 推理场景。',
+        description: 'The homepage description for SEO',
+      })}>
       <HomepageHeader />
       <main>
         <StatsSection />

@@ -1,0 +1,8 @@
+{
+  "label": "评估与演示",
+  "position": 5,
+  "link": {
+    "type": "generated-index",
+    "description": "通过模拟器、AI 核 RTL 与 FPGA 演示平台评估方案的技术可行性。"
+  }
+}

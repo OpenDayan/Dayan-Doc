@@ -326,8 +326,8 @@ NpuCoreConfig = NpuCoreParamsKey := Some(NpuCoreParams())
 
 | 精度 | 峰值算力 |
 | --- | --- |
-| FP8 | 4 TFLOPS |
-| BF16 | 2 TFLOPS |
+| FP8 | 4 TFLOPS/GHz |
+| BF16 | 2 TFLOPS/GHz |
 
 | Config 片段 | 关键设置 |
 | --- | --- |

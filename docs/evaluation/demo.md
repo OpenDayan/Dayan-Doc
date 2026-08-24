@@ -14,7 +14,7 @@ import TerminalPlayer from '@site/src/components/TerminalPlayer';
 | --- | --- |
 | 板卡 | AXVU13P（`xcvu13p-fhgb2104-2-i`） |
 | DUT 配置 | `rvtsoc`（`RvtsocWrapper`，`RvtsocConfig`） |
-| DUT 算力 | FP8 **4 TFLOPS** / BF16 **2 TFLOPS** @ 1 GHz |
+| DUT 算力 | FP8 **4 TFLOPS/GHz** , BF16 **2 TFLOPS/GHz**<br/>200 / 100 GFLOPS @ 50 MHz |
 | DUT 主频 | **50 MHz**（`clk_wiz_0` 默认输出） |
 | 内存 | 板载 DDR4 16 GB（主机 DMA 与 DUT 共享） |
 | 推理框架 | llama.cpp（RNPU backend） |
@@ -53,5 +53,5 @@ llama.cpp 内存统计（MiB）：
 
 ## 说明
 
-- 当前主频为 50 MHz，为平台默认配置；`RvtsocConfig` 的算力指标（FP8 4 TFLOPS / BF16 2 TFLOPS）为 1 GHz 下的峰值算力，当前主频远低于此，可通过 `tcl/set_clk.tcl` 提升时钟频率以获得更高吞吐。
+- 当前主频为 50 MHz，为平台默认配置；`RvtsocConfig` 的算力指标（FP8 4 TFLOPS/GHz / BF16 2 TFLOPS/GHz）为按主频归一化的峰值算力，当前主频远低于此，可通过 `tcl/set_clk.tcl` 提升时钟频率以获得更高吞吐。
 - 本次测试为功能与链路验证，后续将补充更高主频下的吞吐 / 延迟数据及与典型硬件的对比。

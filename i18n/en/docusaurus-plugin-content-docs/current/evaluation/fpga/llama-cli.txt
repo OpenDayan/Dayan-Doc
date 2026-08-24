@@ -1,0 +1,47 @@
+npu@npu-fpga4:~/test_dir$ ./run_llama_v1_260616.sh
+[INFO] backend init runtime
+Runtime initialized successfully.
+[INFO] backend load kernelset
+Kernel set loaded successfully.
+
+Loading model...  
+
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b8400-fb7a95d3
+model      : DeepSeek-R1-Distill-Qwen-1.5B-BF16.gguf
+modalities : text
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read               add a text file
+
+
+> 你好
+
+[Start thinking]
+嗯，用户问“你好”。这看起来像是一个打招呼的问候。可能用户想表达对某种情境的问候，或者是在询问帮助内容。我应该以友好且简洁的方式回应，同时询问用户具体想了解什么，这样可以更好地帮助他们。
+
+[End thinking]
+
+
+
+你好！有什么我可以帮助你的吗？
+
+[ Prompt: 2.5 t/s | Generation: 0.6 t/s ]
+
+> 
+
+Exiting...
+llama_memory_breakdown_print: | memory breakdown [MiB] | total   free    self   model   context   compute    unaccounted |
+llama_memory_breakdown_print: |   - RNPU0 (RNPU-0)     |  4095 =  702 + (3376 =  2944 +     112 +     320) +          16 |
+llama_memory_breakdown_print: |   - Host               |                  509 =   445 +       0 +      64                |

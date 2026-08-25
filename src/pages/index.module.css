@@ -4,10 +4,94 @@
  */
 
 .heroBanner {
-  padding: 5rem 0;
-  text-align: center;
+  --npu-glow: color-mix(
+    in srgb,
+    var(--ifm-color-primary-lightest) 22%,
+    transparent
+  );
+  --npu-edge-shade: color-mix(
+    in srgb,
+    var(--ifm-color-primary-darkest) 34%,
+    transparent
+  );
+  --npu-edge-sheen: color-mix(
+    in srgb,
+    var(--ifm-color-primary-lightest) 10%,
+    transparent
+  );
+  --npu-scrim-core: color-mix(
+    in srgb,
+    var(--ifm-color-primary-darkest) 40%,
+    transparent
+  );
+  --npu-scrim-mid: color-mix(
+    in srgb,
+    var(--ifm-color-primary-darkest) 16%,
+    transparent
+  );
+
+  padding: 4rem 0;
   position: relative;
+  isolation: isolate;
   overflow: hidden;
+
+  background-color: var(--ifm-color-primary);
+  background-image: radial-gradient(
+      ellipse 52% 85% at 72% 45%,
+      var(--npu-glow) 0%,
+      transparent 68%
+    ),
+    linear-gradient(
+      125deg,
+      var(--npu-edge-shade) 0%,
+      transparent 38%,
+      transparent 64%,
+      var(--npu-edge-sheen) 100%
+    );
+}
+
+/* 左侧文字区径向遮罩，保证文案对比度 */
+.heroBanner::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse 42% 75% at 32% 50%,
+    var(--npu-scrim-core) 0%,
+    var(--npu-scrim-mid) 48%,
+    transparent 82%
+  );
+}
+
+/* 左文右图布局（模仿 Coral 首屏） */
+.heroGrid {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+}
+
+.heroCopy {
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+}
+
+.heroArt {
+  flex: 0 0 42%;
+  max-width: 460px;
+  display: block;
+  filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.18));
+}
+
+.heroArt svg {
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
 .eyebrow {
@@ -25,21 +109,15 @@
 }
 
 .lead {
-  max-width: 640px;
-  margin: 0 auto 2rem;
+  max-width: 560px;
+  margin: 0 0 2rem;
   opacity: 0.92;
-}
-
-@media screen and (max-width: 996px) {
-  .heroBanner {
-    padding: 2rem;
-  }
 }
 
 .buttons {
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 1rem;
   flex-wrap: wrap;
 }
@@ -47,6 +125,63 @@
 .githubButton {
   color: var(--ifm-color-primary-contrast-color);
   border-color: var(--ifm-color-primary-contrast-color);
+}
+
+:global([data-theme='dark']) .heroBanner {
+  --npu-glow: color-mix(
+    in srgb,
+    var(--ifm-color-primary-light) 16%,
+    transparent
+  );
+  --npu-edge-shade: color-mix(
+    in srgb,
+    var(--ifm-background-color) 54%,
+    transparent
+  );
+  --npu-edge-sheen: color-mix(
+    in srgb,
+    var(--ifm-color-primary-light) 7%,
+    transparent
+  );
+  --npu-scrim-core: color-mix(
+    in srgb,
+    var(--ifm-background-color) 52%,
+    transparent
+  );
+  --npu-scrim-mid: color-mix(
+    in srgb,
+    var(--ifm-background-color) 24%,
+    transparent
+  );
+}
+
+@media screen and (max-width: 996px) {
+  .heroBanner {
+    padding: 2rem;
+  }
+
+  .heroGrid {
+    flex-direction: column-reverse;
+    gap: 1.5rem;
+  }
+
+  .heroCopy {
+    text-align: center;
+  }
+
+  .lead {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .buttons {
+    justify-content: center;
+  }
+
+  .heroArt {
+    flex: none;
+    max-width: 340px;
+  }
 }
 
 .stats {

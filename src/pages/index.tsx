@@ -5,6 +5,7 @@ import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Translate, {translate} from '@docusaurus/Translate';
 import Layout from '@theme/Layout';
 import HomepageFeatures from '@site/src/components/HomepageFeatures';
+import NpuIllustration from '@site/src/components/NpuIllustration';
 import Heading from '@theme/Heading';
 
 import styles from './index.module.css';
@@ -14,31 +15,36 @@ function HomepageHeader() {
   return (
     <header className={clsx('hero hero--primary', styles.heroBanner)}>
       <div className="container">
-        <p className={styles.eyebrow}>
-          <Translate id="homepage.eyebrow">启蒙 NPU</Translate>
-        </p>
-        <Heading as="h1" className="hero__title">
-          {siteConfig.title}
-        </Heading>
-        <p className={clsx('hero__subtitle', styles.subtitle)}>
-          <Translate id="homepage.subtitle">张量原生 RISC-V + AI 解决方案</Translate>
-        </p>
-        <p className={styles.lead}>
-          <Translate id="homepage.lead">
-            面向张量计算打造 RISC-V 扩展指令集、AI 核与 AI 软件栈一体化方案，大衍助力高能效推理 AI 芯片快速落地。
-          </Translate>
-        </p>
-        <div className={styles.buttons}>
-          <Link
-            className="button button--secondary button--lg"
-            to="/docs/intro">
-            <Translate id="homepage.cta">开始了解大衍</Translate>
-          </Link>
-          <Link
-            className={clsx('button button--outline button--secondary button--lg', styles.githubButton)}
-            href="https://github.com/OpenDayan/Dayan">
-            GitHub
-          </Link>
+        <div className={styles.heroGrid}>
+          <div className={styles.heroCopy}>
+            <p className={styles.eyebrow}>
+              <Translate id="homepage.eyebrow">启蒙 NPU</Translate>
+            </p>
+            <Heading as="h1" className="hero__title">
+              {siteConfig.title}
+            </Heading>
+            <p className={clsx('hero__subtitle', styles.subtitle)}>
+              <Translate id="homepage.subtitle">张量原生 RISC-V + AI 解决方案</Translate>
+            </p>
+            <p className={styles.lead}>
+              <Translate id="homepage.lead">
+                面向张量计算打造 RISC-V 扩展指令集、AI 核与 AI 软件栈一体化方案，大衍助力高能效推理 AI 芯片快速落地。
+              </Translate>
+            </p>
+            <div className={styles.buttons}>
+              <Link
+                className="button button--secondary button--lg"
+                to="/docs/intro">
+                <Translate id="homepage.cta">开始了解大衍</Translate>
+              </Link>
+              <Link
+                className={clsx('button button--outline button--secondary button--lg', styles.githubButton)}
+                href="https://github.com/OpenDayan/Dayan">
+                GitHub
+              </Link>
+            </div>
+          </div>
+          <NpuIllustration className={styles.heroArt} />
         </div>
       </div>
     </header>

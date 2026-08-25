@@ -60,6 +60,33 @@ GIT_USER=<你的 GitHub 用户名> npm run deploy
 
 该命令会构建站点并推送到 `gh-pages` 分支。
 
+### 部署到 Cloudflare Pages（留言表单）
+
+首页的留言表单通过 Cloudflare Pages Function（`/api/contact`）校验并存储到
+Cloudflare D1 数据库。配置步骤：
+
+1. 在 Cloudflare 控制台创建一个 D1 数据库（例如 `dayan-contact`），并执行
+   [`migrations/0001_create_contact_submissions.sql`](migrations/0001_create_contact_submissions.sql)
+   中的建表语句：
+
+   ```bash
+   npx wrangler d1 execute dayan-contact --remote \
+     --file=./migrations/0001_create_contact_submissions.sql
+   ```
+
+2. 在 Pages 项目的 **Settings → Functions → Bindings** 中添加 D1 绑定：
+   - Variable name: `CONTACT_DB`
+   - Database: 上一步创建的数据库
+
+3. 在 Cloudflare Turnstile 中创建站点，然后在 Pages 项目中设置环境变量：
+   - `TURNSTILE_SITE_KEY`（构建变量，用于前端渲染验证组件）
+   - `TURNSTILE_SECRET_KEY`（Secret，用于服务端校验）
+
+4. 可选：设置 `FORM_HASH_SALT`（Secret）为 IP 哈希加盐，增强访客隐私。
+
+> 注意：GitHub Pages 等纯静态托管不支持 Pages Function，表单接口
+> `/api/contact` 仅在 Cloudflare Pages 上可用。
+
 ## 贡献
 
 欢迎参与大衍开源社区，详见 [社区文档](https://github.com/OpenDayan) 与各文档页面的「编辑此页」链接。

@@ -45,6 +45,10 @@ const config: Config = {
     },
   },
 
+  customFields: {
+    turnstileSiteKey: process.env.TURNSTILE_SITE_KEY ?? '',
+  },
+
   plugins: [
     // 让 Markdown/MDX 中 require("*.cast") 返回资源 URL，用于 asciinema 播放器
     () => ({
@@ -106,6 +110,7 @@ const config: Config = {
           label: '文档',
         },
         {to: '/blog', label: '博客', position: 'left'},
+        {to: '/contact', label: '联系我们', position: 'left'},
         {
           href: 'https://github.com/OpenDayan/Dayan',
           label: 'GitHub',

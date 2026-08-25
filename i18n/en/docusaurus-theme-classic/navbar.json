@@ -18,5 +18,9 @@
   "item.label.GitHub": {
     "message": "GitHub",
     "description": "Navbar item with label GitHub"
+  },
+  "item.label.联系我们": {
+    "message": "Contact Us",
+    "description": "Navbar item with label 联系我们"
   }
 }

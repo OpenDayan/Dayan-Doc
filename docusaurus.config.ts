@@ -2,7 +2,9 @@ import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
-// This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
+// GitHub Pages 的项目站点可能部署在仓库名对应的子路径下。
+const siteUrl = new URL(process.env.GITHUB_PAGES_URL || 'https://dayan.example.com');
+const baseUrl = siteUrl.pathname.replace(/\/?$/, '/');
 
 const config: Config = {
   title: '大衍 · Dayan',
@@ -15,10 +17,8 @@ const config: Config = {
     v4: true, // Improve compatibility with the upcoming Docusaurus v4
   },
 
-  // Set the production url of your site here
-  url: 'https://dayan.example.com',
-  // Set the /<baseUrl>/ pathname under which your site is served
-  baseUrl: '/',
+  url: siteUrl.origin,
+  baseUrl,
 
   onBrokenLinks: 'throw',
   markdown: {
@@ -36,7 +36,7 @@ const config: Config = {
       'zh-Hans': {
         label: '简体中文',
         htmlLang: 'zh-Hans',
-        baseUrl: '/zh/',
+        baseUrl: `${baseUrl}zh/`,
       },
       en: {
         label: 'English',

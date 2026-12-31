@@ -50,15 +50,19 @@ npm run serve      # 本地预览构建产物
 
 ## 部署
 
-若使用 GitHub Pages：
+### 部署到 GitHub Pages
+
+在 GitHub 仓库的 **Settings → Pages → Build and deployment** 中，将 **Source**
+设为 **GitHub Actions**。推送到 GitHub 的 `main` 分支时，
+[部署工作流](.github/workflows/deploy.yml) 会自动构建并发布 `build/`。
+也可在 **Actions → Deploy to GitHub Pages → Run workflow** 手动发布。
+
+工作流从 GitHub Pages 读取站点地址，自动适配项目子路径和独立域名。
+修改 Pages 域名后，请重新运行工作流。可在本地模拟项目子路径构建：
 
 ```bash
-USE_SSH=true npm run deploy
-# 或
-GIT_USER=<你的 GitHub 用户名> npm run deploy
+GITHUB_PAGES_URL=https://opendayan.github.io/dayan-doc/ npm run build
 ```
-
-该命令会构建站点并推送到 `gh-pages` 分支。
 
 ### 部署到 Cloudflare Pages（留言表单）
 

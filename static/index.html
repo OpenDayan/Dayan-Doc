@@ -5,20 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>大衍 · Dayan</title>
     <script>
-      // 根路径只负责按浏览器首选语言跳转：中文跳 /zh/，其他语言一律跳 /en/
+      // 使用相对路径，保留 GitHub Pages 的项目子路径。
       (function () {
         var prefersZh = (navigator.language || '')
           .toLowerCase()
           .startsWith('zh');
-        var target = prefersZh ? '/zh/' : '/en/';
+        var target = prefersZh ? './zh/' : './en/';
         window.location.replace(target);
       })();
     </script>
-    <meta http-equiv="refresh" content="0;url=/zh/" />
+    <meta http-equiv="refresh" content="0;url=./zh/" />
   </head>
   <body>
     <noscript>
-      <a href="/zh/">中文</a> | <a href="/en/">English</a>
+      <a href="./zh/">中文</a> | <a href="./en/">English</a>
     </noscript>
   </body>
 </html>

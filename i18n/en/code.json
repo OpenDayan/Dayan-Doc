@@ -345,7 +345,7 @@
     "message": "Open AI Core Compute"
   },
   "homepage.stats.1.value": {
-    "message": "FP8 / BF16"
+    "message": "TF32 / FP16 / BF16 / MXFP8 / INT8 / MXFP4 / INT4"
   },
   "homepage.stats.1.label": {
     "message": "Mainstream Mixed Precision"
@@ -376,7 +376,7 @@
     "message": "Open AI Core"
   },
   "homepage.features.core.description": {
-    "message": "Customizable compute (e.g. 4 TFLOPS, 8 TFLOPS) with mainstream mixed precision (FP8, BF16, etc.), flexible by design."
+    "message": "Customizable compute (e.g. 4 TFLOPS, 8 TFLOPS) with mixed-precision support for TF32, FP16, BF16, MXFP8, INT8, MXFP4, and INT4."
   },
   "homepage.features.software.title": {
     "message": "Full-Stack AI Software"

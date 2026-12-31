@@ -54,7 +54,11 @@ function HomepageHeader() {
 function StatsSection() {
   const stats = [
     {value: translate({id: 'homepage.stats.0.value', message: 'TFLOPS 可定制'}), label: translate({id: 'homepage.stats.0.label', message: '开源 AI 核算力'})},
-    {value: translate({id: 'homepage.stats.1.value', message: 'FP8 / BF16'}), label: translate({id: 'homepage.stats.1.label', message: '主流混合精度'})},
+    {
+      value: translate({id: 'homepage.stats.1.value', message: 'TF32 / FP16 / BF16 / MXFP8 / INT8 / MXFP4 / INT4'}),
+      valueClassName: styles.precisionValue,
+      label: translate({id: 'homepage.stats.1.label', message: '主流混合精度'}),
+    },
     {value: translate({id: 'homepage.stats.2.value', message: 'RISC-V'}), label: translate({id: 'homepage.stats.2.label', message: '张量扩展指令集'})},
     {value: translate({id: 'homepage.stats.3.value', message: '全栈开源'}), label: translate({id: 'homepage.stats.3.label', message: '从 ISA 到软件栈'})},
   ];
@@ -64,7 +68,7 @@ function StatsSection() {
         <div className="row">
           {stats.map((s) => (
             <div key={s.label} className={clsx('col col--3 text--center', styles.statItem)}>
-              <div className={styles.statValue}>{s.value}</div>
+              <div className={clsx(styles.statValue, s.valueClassName)}>{s.value}</div>
               <div className={styles.statLabel}>{s.label}</div>
             </div>
           ))}

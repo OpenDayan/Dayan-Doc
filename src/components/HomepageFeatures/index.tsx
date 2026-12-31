@@ -25,7 +25,7 @@ const FeatureList: FeatureItem[] = [
     title: <Translate id="homepage.features.core.title">开源 AI 核</Translate>,
     description: (
       <Translate id="homepage.features.core.description">
-        算力可定制（如 4 TFLOPS、8 TFLOPS 等），支持主流混合精度（FP8、BF16 等），允许灵活定制。
+        算力可定制（如 4 TFLOPS、8 TFLOPS 等），支持主流混合精度（TF32、FP16、BF16、MXFP8、INT8、MXFP4、INT4）。
       </Translate>
     ),
   },
